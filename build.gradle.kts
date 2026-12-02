@@ -2,7 +2,7 @@ plugins {
     base
 }
 
-version = "2.4.21"
+version = "2.5.0"
 
 repositories {
     mavenCentral()
